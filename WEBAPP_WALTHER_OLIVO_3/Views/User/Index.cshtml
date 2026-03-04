@@ -1,0 +1,105 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+<div class="modal fade" id="userModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalTitle">Nuevo Post</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <form id="userForm">
+
+                    <div class="mb-3 d-none" id="idContainer">
+                        <label class="form-label">ID</label>
+                        <input type="number" id="userId" class="form-control" disabled />
+                    </div>
+
+                    <div class="row">
+                        <div class="mb-3">
+                            <select name="select" id="userSelect" class="form-select">
+                                <option value="">Seleccione un usuario...</option>
+                            </select>
+
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label>Title</label>
+                            <input type="text" id="title" class="form-control" required maxlength="100" />
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label>Body</label>
+                            <input type="text" id="body" class="form-control" required />
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button class="btn btn-success" onclick="saveUser()">Guardar</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="deleteModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title">Confirmar Eliminación</h5>
+                <button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                ¿Seguro que deseas eliminar este post?
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button class="btn btn-danger" onclick="confirmDelete()">Eliminar</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div>
+    <button class="btn btn-primary mb-3" onclick="openCreateModal()">
+        Nuevo Usuario
+    </button>
+    <table id="tableUsers"
+           class="table table-bordered table-hover table-striped align-middle">
+        <thead class="table-dark text-center">
+            <tr>
+                <th>Id</th>
+                <th>Username</th>
+                <th>Title</th>
+                <th>Body</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+
+        <tbody class="text-center">
+        </tbody>
+    </table>
+</div>
+<script src="~/js/user.js"></script>
+
+<script>
+    console.log("El archivo index.js ya cargó");
+</script>
