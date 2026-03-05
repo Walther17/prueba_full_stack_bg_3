@@ -39,7 +39,7 @@ namespace WEBAPP_WALTHER_OLIVO_3.Controllers
         }
 
         [HttpGet("api/post")]
-        public async Task<ActionResult<List<Post>>> Get()
+        public async Task<ActionResult<List<Post>>> Get(string? search)
         {
             Task<HttpResponseMessage> taskPosts = _httClient.GetAsync(_urlPosts);
             Task<HttpResponseMessage> taskUsers = _httClient.GetAsync(_urlUsers);
@@ -72,8 +72,16 @@ namespace WEBAPP_WALTHER_OLIVO_3.Controllers
                     return post;
                 })
                 .Where(x => !_postDeletedIds.Contains(x.Id))
-                .ToList();
-
+                               .ToList();
+            
+            if (!string.IsNullOrEmpty(search))
+            {
+                postsConNombre
+                 .Where(x =>
+                    x.Title.Contains(search, StringComparison.OrdinalIgnoreCase)
+                ).
+                ToList();
+            }
 
             return Ok(postsConNombre);
         }
@@ -87,6 +95,20 @@ namespace WEBAPP_WALTHER_OLIVO_3.Controllers
                 return StatusCode((int)response.StatusCode);
             }
             List<User> result = await response.Content.ReadFromJsonAsync<List<User>>();
+            return Ok(result);
+        }
+
+        [HttpGet("api/user")]
+        public async Task<ActionResult<List<User>>> GetById()
+        {
+            HttpResponseMessage response = await _httClient.GetAsync(_urlUsers);
+            if (!response.IsSuccessStatusCode)
+            {
+                return StatusCode((int)response.StatusCode);
+            }
+
+            List<User> result = await response.Content.ReadFromJsonAsync<List<User>>();
+            List<User> users = result.Where(x => x.Id > 0 = x.Id )
             return Ok(result);
         }
     }

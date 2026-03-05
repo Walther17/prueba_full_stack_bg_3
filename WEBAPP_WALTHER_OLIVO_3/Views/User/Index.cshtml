@@ -82,6 +82,18 @@
     <button class="btn btn-primary mb-3" onclick="openCreateModal()">
         Nuevo Usuario
     </button>
+
+    <div class="row">
+        <div class="col-md-11 mb-3">
+            <input type="text" placeholder="Search...." id="search" class="form-control" maxlength="100" />
+        </div>
+
+        <div class="col-md-1 mb-3">
+            <button class="btn btn-primary mb-3" onclick="onSearch()">
+                Buscar
+            </button>
+        </div>
+    </div>
     <table id="tableUsers"
            class="table table-bordered table-hover table-striped align-middle">
         <thead class="table-dark text-center">

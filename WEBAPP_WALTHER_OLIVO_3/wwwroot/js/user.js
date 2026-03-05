@@ -25,16 +25,32 @@ function confirmDelete() {
     });
 }
 
-    let search = '';
+let inputSearch = '';
+let search = '';
+    
+
+
+function onSearch() {
+    inputSearch = document.getElementById("search");
+    search = inputSearch.value;
+    console.log("search", search);
+
+    if (search.trim() != '' || search != null) {
+        console.log("llamando a loadPost()");
+            loadPost();
+        }
+    }
+
+
     function loadPost() {
         $.ajax({
             url: '/api/post',
             type: 'GET',
-            //data: {
+            data: {
             //    page: 1,
             //    size: 10,
-            //    search: search
-            //},
+                search: search
+            },
             success: function (resp) {
                 console.log("resp.results", resp);
                 renderTableBody(resp);

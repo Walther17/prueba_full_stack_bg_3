@@ -3,32 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\wwwroot\\js\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\wwwroot\\js\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\wwwroot\\js\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\wwwroot\\js\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{569FFF95-A013-4AC5-9959-BDEC57000092}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|c:\\users\\wolivo\\documents\\webapp_walther_olivo_3\\webapp_walther_olivo_3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1A2B669A-7229-17FC-EB50-BF06C66A4ABD}|WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3.csproj|solutionrelative:webapp_walther_olivo_3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,17 +38,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 250,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "user.js",
               "DocumentMoniker": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3\\wwwroot\\js\\user.js",
               "RelativeDocumentMoniker": "WEBAPP_WALTHER_OLIVO_3\\wwwroot\\js\\user.js",
               "ToolTip": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3\\wwwroot\\js\\user.js",
               "RelativeToolTip": "WEBAPP_WALTHER_OLIVO_3\\wwwroot\\js\\user.js",
-              "ViewState": "AgIAAIIAAAAAAAAAAAAQwJcAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwDwAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
               "WhenOpened": "2026-03-04T18:51:54.682Z",
               "IsPinned": true,
@@ -62,20 +62,20 @@
               "RelativeDocumentMoniker": "WEBAPP_WALTHER_OLIVO_3\\Views\\User\\Index.cshtml",
               "ToolTip": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3\\Views\\User\\Index.cshtml",
               "RelativeToolTip": "WEBAPP_WALTHER_OLIVO_3\\Views\\User\\Index.cshtml",
-              "ViewState": "AgIAADkAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFoAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-04T18:56:03.955Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "UserController.cs",
               "DocumentMoniker": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "WEBAPP_WALTHER_OLIVO_3\\Controllers\\UserController.cs",
               "ToolTip": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3\\Controllers\\UserController.cs",
               "RelativeToolTip": "WEBAPP_WALTHER_OLIVO_3\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAIwFwAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAwFAAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-04T18:39:41.874Z",
               "EditorCaption": ""
@@ -101,14 +101,14 @@
               "RelativeDocumentMoniker": "WEBAPP_WALTHER_OLIVO_3\\Models\\User.cs",
               "ToolTip": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3\\Models\\User.cs",
               "RelativeToolTip": "WEBAPP_WALTHER_OLIVO_3\\Models\\User.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-04T18:42:47.534Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3\\appsettings.json",
               "RelativeDocumentMoniker": "WEBAPP_WALTHER_OLIVO_3\\appsettings.json",
@@ -121,13 +121,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3\\Program.cs",
               "RelativeDocumentMoniker": "WEBAPP_WALTHER_OLIVO_3\\Program.cs",
               "ToolTip": "C:\\Users\\Wolivo\\Documents\\WEBAPP_WALTHER_OLIVO_3\\WEBAPP_WALTHER_OLIVO_3\\Program.cs",
               "RelativeToolTip": "WEBAPP_WALTHER_OLIVO_3\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-04T18:59:56.187Z",
               "EditorCaption": ""
